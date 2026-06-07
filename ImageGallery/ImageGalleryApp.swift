@@ -1,17 +1,18 @@
-//
-//  ImageGalleryApp.swift
-//  ImageGallery
-//
-//  Created by user on 6/4/26.
-//
-
 import SwiftUI
+
 
 @main
 struct ImageGalleryApp: App {
+    @StateObject var dataModel = DataModel()
+
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationStack {
+                GridView()
+            }
+            .environmentObject(dataModel)
+            .navigationViewStyle(.stack)
         }
     }
 }

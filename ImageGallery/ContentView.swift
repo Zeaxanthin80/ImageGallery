@@ -1,24 +1,22 @@
 //
-//  ContentView.swift
+//  ImageGalleryApp.swift
 //  ImageGallery
 //
 //  Created by user on 6/4/26.
-//
+//  Jose Marquez
+//  https://developer.apple.com/tutorials/sample-apps/imagegallery
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        NavigationStack {
+            GridView()
         }
-        .padding()
     }
 }
 
 #Preview {
     ContentView()
+        .environmentObject(DataModel())
 }
