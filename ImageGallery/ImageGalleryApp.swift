@@ -16,3 +16,8 @@ struct ImageGalleryApp: App {
         }
     }
 }
+
+#Preview {
+    ContentView()
+        .environmentObject(DataModel())
+}
